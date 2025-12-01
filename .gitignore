@@ -1,0 +1,11 @@
+# Virtual env
+dbt/
+
+# dbt artifacts
+target/
+dbt_packages/
+logs/
+
+# Python cache
+__pycache__/
+*.pyc
